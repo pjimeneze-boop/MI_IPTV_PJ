@@ -1,6 +1,6 @@
 {
   "nombre": "Deportes HD",
-  "total": 303,
+  "total": 306,
   "canales": [
     {
       "nombre": "Russian Extreme Ultra (1440p)",
@@ -498,15 +498,6 @@
       "grupo": "Sports",
       "calidad": "1080p",
       "url": "https://barinaslive1.boldmss.com/ESPN_7/ESPN_7.isml/ESPN_7.m3u8",
-      "opciones": []
-    },
-    {
-      "nombre": "ESPN Latin America (1080p)",
-      "id": "ESPNLatinAmerica.us@South",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
-      "grupo": "Sports",
-      "calidad": "1080p",
-      "url": "https://barinaslive1.boldmss.com/ESPN/ESPN.isml/ESPN.m3u8",
       "opciones": []
     },
     {
@@ -1012,6 +1003,50 @@
       "url": "http://stream.mcquack.net/444/index.m3u8",
       "opciones": [
         "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+      ]
+    },
+    {
+      "nombre": "like Gecko) Chrome/154.0.0.0 Safari/537.36\" group-title=\"Sports\",ESPN 3 Latin America (1080p)",
+      "id": "ESPN3LatinAmerica.us@South",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png",
+      "grupo": "",
+      "calidad": "1080p",
+      "url": "https://360tv-live1.boldmss.com/ESPN_3/ESPN_3.isml/ESPN_3.m3u8",
+      "opciones": [
+        "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+      ]
+    },
+    {
+      "nombre": "like Gecko) Chrome/154.0.0.0 Safari/537.36\" group-title=\"Sports\",ESPN 4 Latin America (1080p)",
+      "id": "ESPN4LatinAmerica.us@South",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png",
+      "grupo": "",
+      "calidad": "1080p",
+      "url": "https://360tv-live1.boldmss.com/ESPN_4/ESPN_4.isml/ESPN_4.m3u8",
+      "opciones": [
+        "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+      ]
+    },
+    {
+      "nombre": "like Gecko) Chrome/154.0.0.0 Safari/537.36\" group-title=\"Sports\",ESPN 6 Latin America (1080p)",
+      "id": "ESPN6LatinAmerica.us@SD",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/ESPN_6_logo.svg/960px-ESPN_6_logo.svg.png",
+      "grupo": "",
+      "calidad": "1080p",
+      "url": "https://360tv-live1.boldmss.com/ESPN_6/ESPN_6.isml/ESPN_6.m3u8",
+      "opciones": [
+        "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+      ]
+    },
+    {
+      "nombre": "like Gecko) Chrome/154.0.0.0 Safari/537.36\" group-title=\"Sports\",ESPN Latin America (1080p)",
+      "id": "ESPNLatinAmerica.us@South",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
+      "grupo": "",
+      "calidad": "1080p",
+      "url": "https://360tv-live1.boldmss.com/ESPN/ESPN.isml/ESPN.m3u8",
+      "opciones": [
+        "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
       ]
     },
     {
