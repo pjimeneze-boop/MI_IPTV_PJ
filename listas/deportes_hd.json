@@ -1,16 +1,7 @@
 {
   "nombre": "Deportes HD",
-  "total": 308,
+  "total": 306,
   "canales": [
-    {
-      "nombre": "Russian Extreme Ultra (1440p)",
-      "id": "RussianExtremeUltra.ru@SD",
-      "logo": "https://i.imgur.com/Dk8VbAc.png",
-      "grupo": "Sports",
-      "calidad": "1440p",
-      "url": "http://46.53.200.153:7777/play/test_krask1/index.m3u8",
-      "opciones": []
-    },
     {
       "nombre": "TRT Spor Yildiz (1440p) [Geo-blocked]",
       "id": "TRTSporYildiz.tr@SD",
@@ -474,7 +465,7 @@
       "opciones": []
     },
     {
-      "nombre": "ESPN 3 (Brazil) (1080p)",
+      "nombre": "ESPN 3 (1080p)",
       "id": "ESPN3.br@SD",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png",
       "grupo": "Sports",
@@ -483,7 +474,7 @@
       "opciones": []
     },
     {
-      "nombre": "ESPN 4 (Brazil) (1080p)",
+      "nombre": "ESPN 4 (1080p)",
       "id": "ESPN4.br@SD",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png",
       "grupo": "Sports",
@@ -1673,15 +1664,6 @@
       "opciones": []
     },
     {
-      "nombre": "Tigo Sports (El Salvador) (1080p)",
-      "id": "TigoSports.sv@SD",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025.png/960px-Tigo_Sports_2025.png",
-      "grupo": "Sports",
-      "calidad": "1080p",
-      "url": "http://45.167.2.101:8000/play/a0pp/index.m3u8",
-      "opciones": []
-    },
-    {
       "nombre": "Tigo Sports (Honduras) (1080p)",
       "id": "TigoSports.hn@SD",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025.png/960px-Tigo_Sports_2025.png",
@@ -2087,7 +2069,7 @@
       "opciones": []
     },
     {
-      "nombre": "ESPN 2 (United States) HD (720p)",
+      "nombre": "ESPN 2 HD (720p)",
       "id": "ESPN2.us@HD",
       "logo": "https://i.imgur.com/00tsvjE.png",
       "grupo": "Sports",
