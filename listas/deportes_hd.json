@@ -1,6 +1,6 @@
 {
   "nombre": "Deportes HD",
-  "total": 306,
+  "total": 308,
   "canales": [
     {
       "nombre": "TRT Spor Yildiz (1440p) [Geo-blocked]",
@@ -663,6 +663,15 @@
       "opciones": []
     },
     {
+      "nombre": "FOX (1080p)",
+      "id": "FOX.mx@HD",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+      "grupo": "Sports",
+      "calidad": "1080p",
+      "url": "http://186.33.57.100:8000/play/a1t9/index.m3u8",
+      "opciones": []
+    },
+    {
       "nombre": "FOX Central (1080p)",
       "id": "FOXCentral.mx@CostaRica",
       "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
@@ -1175,6 +1184,15 @@
       "grupo": "Sports",
       "calidad": "1080p",
       "url": "http://195.178.110.110/movistar/index.m3u8",
+      "opciones": []
+    },
+    {
+      "nombre": "Mpira TV (1080p)",
+      "id": "MpiraTV.mw@SD",
+      "logo": "https://i.imgur.com/n9RQLIM.jpg",
+      "grupo": "Sports",
+      "calidad": "1080p",
+      "url": "https://dm5q5evajzvnz.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-svz5xbnmxjdsz/93a2b497-526d-4838-8e13-a059766eecb5/0.m3u8",
       "opciones": []
     },
     {
