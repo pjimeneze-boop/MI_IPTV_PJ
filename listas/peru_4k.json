@@ -1,6 +1,6 @@
 {
   "nombre": "Perú 4K",
-  "total": 209,
+  "total": 210,
   "canales": [
     {
       "nombre": "A&E Latin America (1080p)",
@@ -54,6 +54,15 @@
       "grupo": "Movies",
       "calidad": "1080p",
       "url": "http://181.78.8.199:8000/play/a0cu/index.m3u8",
+      "opciones": []
+    },
+    {
+      "nombre": "Canal N (1080p)",
+      "id": "CanalN.pe@SD",
+      "logo": "https://i.imgur.com/Xytvw3J.png",
+      "grupo": "News",
+      "calidad": "1080p",
+      "url": "http://38.250.174.39:8199/play/a03o/index.m3u8",
       "opciones": []
     },
     {

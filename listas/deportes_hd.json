@@ -312,6 +312,15 @@
       "opciones": []
     },
     {
+      "nombre": "Colimdo TV (1080p)",
+      "id": "ColimdoTV.do@SD",
+      "logo": "https://i.imgur.com/ZeUgLCa.png",
+      "grupo": "Sports",
+      "calidad": "1080p",
+      "url": "https://edge.livestreaminggroup.info/colimdotvlive/index.m3u8",
+      "opciones": []
+    },
+    {
       "nombre": "Cricket Gold (1080p)",
       "id": "CricketGold.au@SD",
       "logo": "https://resources.cricket-australia.pulselive.com/cricket-australia/photo/2025/07/25/836eddae-4329-4542-ad17-dcd37e9d951a/Cricket-Gold-1920x1080_noBG.png",
@@ -1115,7 +1124,7 @@
     {
       "nombre": "Match4 (1080p)",
       "id": "Match4.hu@SD",
-      "logo": "https://i.imgur.com/hzexBLX.png",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/5/55/Match4_2026.svg/revision/latest?cb=20260903131006",
       "grupo": "Sports",
       "calidad": "1080p",
       "url": "http://141.94.193.53/Match4_HD/index.m3u8",
@@ -1464,15 +1473,6 @@
       "opciones": []
     },
     {
-      "nombre": "Sony Sports Ten 3 Hindi (1080p)",
-      "id": "SonySportsTen3Hindi.in@SD",
-      "logo": "https://dtil.tmsimg.com/assets/GNLZZGG0025TCMR.png?lock=720x540",
-      "grupo": "Sports",
-      "calidad": "1080p",
-      "url": "https://r2.amml.in/sony-ten-3-hd/live.m3u8",
-      "opciones": []
-    },
-    {
       "nombre": "SOS Kanal Plus (1080p)",
       "id": "SOSKanalPlus.rs@SD",
       "logo": "https://i.imgur.com/9SD40uH.png",
@@ -1704,6 +1704,15 @@
       "grupo": "Sports",
       "calidad": "1080p",
       "url": "http://186.33.57.100:8000/play/a2r7/index.m3u8",
+      "opciones": []
+    },
+    {
+      "nombre": "Tivibu Spor (1080p)",
+      "id": "TivibuSpor.tr@SD",
+      "logo": "https://i.imgur.com/qvrKQY3.png",
+      "grupo": "Sports",
+      "calidad": "1080p",
+      "url": "https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/tivibusporhd.m3u8",
       "opciones": []
     },
     {
@@ -2046,15 +2055,6 @@
       "grupo": "Sports",
       "calidad": "720p",
       "url": "https://hls.tvabierta.net/hls/036.m3u8",
-      "opciones": []
-    },
-    {
-      "nombre": "Colimdo TV (720p)",
-      "id": "ColimdoTV.do@SD",
-      "logo": "https://i.imgur.com/ZeUgLCa.png",
-      "grupo": "Sports",
-      "calidad": "720p",
-      "url": "https://cnn.livestreaminggroup.info:3132/live/colimdotvlive.m3u8",
       "opciones": []
     },
     {

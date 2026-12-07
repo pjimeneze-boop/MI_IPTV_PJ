@@ -67,6 +67,8 @@
 #DESCRIPTION CCTV-Storm Football (1080p)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//45.171.64.30%3a6060/play/a00w/index.m3u8:Claro Sports (1080p)
 #DESCRIPTION Claro Sports (1080p)
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//edge.livestreaminggroup.info/colimdotvlive/index.m3u8:Colimdo TV (1080p)
+#DESCRIPTION Colimdo TV (1080p)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//streams2.sofast.tv/ptnr-yupptv/title-cricketgold/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b2048bb8-1686-4432-aa50-647245383e0c/manifest.m3u8:Cricket Gold (1080p)
 #DESCRIPTION Cricket Gold (1080p)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//45.134.141.161%3a2200/ARG/Formula_1_HD/index.m3u8:DAZN F1 (1080p)
@@ -315,8 +317,6 @@
 #DESCRIPTION Sky Sports 1 (1080p)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//200.115.120.1%3a8000/play/ca82266/index.m3u8:Sky Sports 2 (1080p)
 #DESCRIPTION Sky Sports 2 (1080p)
-#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//r2.amml.in/sony-ten-3-hd/live.m3u8:Sony Sports Ten 3 Hindi (1080p)
-#DESCRIPTION Sony Sports Ten 3 Hindi (1080p)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//edge-rs-04.maksnet.tv/soskanalplus/soskanalplus.stream/playlist.m3u8:SOS Kanal Plus (1080p)
 #DESCRIPTION SOS Kanal Plus (1080p)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//88.212.15.50/live/test_rtvs_sport_hevc/playlist.m3u8:Sport (Slovakia) (1080p)
@@ -369,6 +369,8 @@
 #DESCRIPTION Tigo Sports (Bolivia) (1080p)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//186.33.57.100%3a8000/play/a2r7/index.m3u8:Tigo Sports (Honduras) (1080p)
 #DESCRIPTION Tigo Sports (Honduras) (1080p)
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/tivibusporhd.m3u8:Tivibu Spor (1080p)
+#DESCRIPTION Tivibu Spor (1080p)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//tjktv-live.tjk.org/tjktv.m3u8:TJK TV (1080p)
 #DESCRIPTION TJK TV (1080p)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//tjktv-live.tjk.org/tjktv2/tjktv2.m3u8:TJK TV 2 (1080p) [Not 24/7]
@@ -445,8 +447,6 @@
 #DESCRIPTION CBS Sports HQ (720p)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//hls.tvabierta.net/hls/036.m3u8:CDN Deportes (720p) [Not 24/7]
 #DESCRIPTION CDN Deportes (720p) [Not 24/7]
-#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//cnn.livestreaminggroup.info%3a3132/live/colimdotvlive.m3u8:Colimdo TV (720p)
-#DESCRIPTION Colimdo TV (720p)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//143.14.134.107/167/index.m3u8:Combate (720p)
 #DESCRIPTION Combate (720p)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//stmv2.voxtvhd.com.br/crtvchile/crtvchile/playlist.m3u8:CRTV (Chile) (720p)
