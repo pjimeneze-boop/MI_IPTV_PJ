@@ -1,6 +1,6 @@
 {
   "nombre": "Perú 4K",
-  "total": 210,
+  "total": 213,
   "canales": [
     {
       "nombre": "A&E Latin America (1080p)",
@@ -156,6 +156,15 @@
       "opciones": []
     },
     {
+      "nombre": "Food Network Latin America (1080p)",
+      "id": "FoodNetworkLatinAmerica.us@Panregional",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png",
+      "grupo": "Cooking",
+      "calidad": "1080p",
+      "url": "http://168.196.127.137:6001/play/a09v/index.m3u8",
+      "opciones": []
+    },
+    {
       "nombre": "FX Latin America (1080p)",
       "id": "FXLatinAmerica.us@Panregional",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png",
@@ -207,6 +216,15 @@
       "grupo": "Documentary",
       "calidad": "1080p",
       "url": "http://15.204.246.24:8080/HistoryHD/index.m3u8",
+      "opciones": []
+    },
+    {
+      "nombre": "Investigation Discovery Latin America (1080p)",
+      "id": "InvestigationDiscoveryLatinAmerica.us@Panregional",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png",
+      "grupo": "Documentary",
+      "calidad": "1080p",
+      "url": "http://38.250.174.39:8199/play/a03f/index.m3u8",
       "opciones": []
     },
     {
@@ -394,6 +412,15 @@
       "grupo": "Entertainment",
       "calidad": "1080p",
       "url": "http://15.204.246.24:8080/MTVHD/index.m3u8",
+      "opciones": []
+    },
+    {
+      "nombre": "National Geographic Latin America (1080p)",
+      "id": "NationalGeographicLatinAmerica.us@Panregional",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",
+      "grupo": "Documentary",
+      "calidad": "1080p",
+      "url": "http://15.204.246.24:8080/NatGeoHD/index.m3u8",
       "opciones": []
     },
     {
