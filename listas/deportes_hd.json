@@ -1,6 +1,6 @@
 {
   "nombre": "Deportes HD",
-  "total": 300,
+  "total": 314,
   "canales": [
     {
       "nombre": "TRT Spor Yildiz (1440p) [Geo-blocked]",
@@ -165,6 +165,114 @@
       "grupo": "Sports",
       "calidad": "1080p",
       "url": "https://dev.aftermind.xyz/edge-hls/unitrust/alfasports/index.m3u8?token=8TXWzhY3h6jrzqEqx",
+      "opciones": []
+    },
+    {
+      "nombre": "Alkass Eight (1080p)",
+      "id": "AlkassEight.qa@SD",
+      "logo": "https://i.imgur.com/ADQkn9l.png",
+      "grupo": "Sports",
+      "calidad": "1080p",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_8/index.m3u8",
+      "opciones": []
+    },
+    {
+      "nombre": "Alkass Five (1080p)",
+      "id": "AlkassFive.qa@SD",
+      "logo": "https://i.imgur.com/6RGNGsM.png",
+      "grupo": "Sports",
+      "calidad": "1080p",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_5/index.m3u8",
+      "opciones": []
+    },
+    {
+      "nombre": "Alkass Four (1080p)",
+      "id": "AlkassFour.qa@SD",
+      "logo": "https://i.imgur.com/iDL65Wu.png",
+      "grupo": "Sports",
+      "calidad": "1080p",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_4/index.m3u8",
+      "opciones": []
+    },
+    {
+      "nombre": "Alkass Nine (1080p)",
+      "id": "AlkassNine.qa@SD",
+      "logo": "https://i.imgur.com/HZmyKrS.png",
+      "grupo": "Sports",
+      "calidad": "1080p",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_9/index.m3u8",
+      "opciones": []
+    },
+    {
+      "nombre": "Alkass One (1080p)",
+      "id": "AlkassOne.qa@SD",
+      "logo": "https://i.imgur.com/10mmlha.png",
+      "grupo": "Sports",
+      "calidad": "1080p",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_1/index.m3u8",
+      "opciones": []
+    },
+    {
+      "nombre": "Alkass Seven (1080p)",
+      "id": "AlkassSeven.qa@SD",
+      "logo": "https://i.imgur.com/3eyHP3S.png",
+      "grupo": "Sports",
+      "calidad": "1080p",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_7/index.m3u8",
+      "opciones": []
+    },
+    {
+      "nombre": "Alkass SHOOF (1080p)",
+      "id": "AlkassSHOOF.qa@SD",
+      "logo": "https://shoof.alkass.net/assets/images/shoof.png",
+      "grupo": "Sports",
+      "calidad": "1080p",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_1/index.m3u8",
+      "opciones": []
+    },
+    {
+      "nombre": "Alkass Six (1080p)",
+      "id": "AlkassSix.qa@SD",
+      "logo": "https://i.imgur.com/CrPSPSC.png",
+      "grupo": "Sports",
+      "calidad": "1080p",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_6/index.m3u8",
+      "opciones": []
+    },
+    {
+      "nombre": "Alkass Ten (1080p)",
+      "id": "AlkassTen.qa@SD",
+      "logo": "https://i.imgur.com/zbWYks3.png",
+      "grupo": "Sports",
+      "calidad": "1080p",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_10/index.m3u8",
+      "opciones": []
+    },
+    {
+      "nombre": "Alkass Three (1080p)",
+      "id": "AlkassThree.qa@SD",
+      "logo": "https://i.imgur.com/d57BdFh.png",
+      "grupo": "Sports",
+      "calidad": "1080p",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_3/index.m3u8",
+      "opciones": []
+    },
+    {
+      "nombre": "Alkass Two (1080p)",
+      "id": "AlkassTwo.qa@SD",
+      "logo": "https://i.imgur.com/8w61kFX.png",
+      "grupo": "Sports",
+      "calidad": "1080p",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_2/index.m3u8",
+      "opciones": []
+    },
+    {
+      "nombre": "America Sports (1080p)",
+      "id": "AmericaSports.ar@SD",
+      "logo": "https://i.imgur.com/GOQ9zOI.png",
+      "grupo": "Sports",
+      "calidad": "1080p",
+      "url": "http://200.50.155.180:8010/play/a0h0d/index.m3u8",
       "opciones": []
     },
     {
@@ -1316,6 +1424,15 @@
       "opciones": []
     },
     {
+      "nombre": "Real Madrid TV English HD (1080p)",
+      "id": "RealMadridTVEnglish.es@HD",
+      "logo": "https://i.imgur.com/5pMo7dL.png",
+      "grupo": "Sports",
+      "calidad": "1080p",
+      "url": "https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/master.m3u8",
+      "opciones": []
+    },
+    {
       "nombre": "Red Bull TV (1080p)",
       "id": "RedBullTV.at@EUMENA",
       "logo": "https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png",
@@ -1808,6 +1925,15 @@
       "grupo": "Sports",
       "calidad": "720p",
       "url": "https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8",
+      "opciones": []
+    },
+    {
+      "nombre": "Alkass SHOOF 2 (720p)",
+      "id": "AlkassSHOOF2.qa@SD",
+      "logo": "https://shoof.alkass.net/assets/images/shoof2.png",
+      "grupo": "Sports",
+      "calidad": "720p",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_2/index.m3u8",
       "opciones": []
     },
     {
