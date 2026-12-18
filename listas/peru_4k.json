@@ -125,7 +125,7 @@
       "logo": "https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg",
       "grupo": "Animation;Kids",
       "calidad": "1080p",
-      "url": "http://15.204.246.24:8080/DisneyHD/index.m3u8",
+      "url": "http://45.171.108.253:8888/DISNEY_CHANNEL/index.m3u8",
       "opciones": []
     },
     {
@@ -153,6 +153,15 @@
       "grupo": "Sports",
       "calidad": "1080p",
       "url": "http://181.78.12.119:16123/play/ch19/index.m3u8",
+      "opciones": []
+    },
+    {
+      "nombre": "ESPN 6 Latin America (1080p)",
+      "id": "ESPN6LatinAmerica.us@SD",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/ESPN_6_logo.svg/960px-ESPN_6_logo.svg.png",
+      "grupo": "Sports",
+      "calidad": "1080p",
+      "url": "http://38.250.174.39:8199/play/a01a/index.m3u8",
       "opciones": []
     },
     {
@@ -382,17 +391,6 @@
       ]
     },
     {
-      "nombre": "like Gecko) Chrome/154.0.0.0 Safari/537.36\" group-title=\"Sports\",ESPN 6 Latin America (1080p)",
-      "id": "ESPN6LatinAmerica.us@SD",
-      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/ESPN_6_logo.svg/960px-ESPN_6_logo.svg.png",
-      "grupo": "",
-      "calidad": "1080p",
-      "url": "https://360tv-live1.boldmss.com/ESPN_6/ESPN_6.isml/ESPN_6.m3u8",
-      "opciones": [
-        "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-      ]
-    },
-    {
       "nombre": "like Gecko) Chrome/154.0.0.0 Safari/537.36\" group-title=\"Sports\",ESPN Latin America (1080p)",
       "id": "ESPNLatinAmerica.us@South",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
@@ -582,7 +580,7 @@
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/StudioUniversal2016.png/960px-StudioUniversal2016.png",
       "grupo": "Undefined",
       "calidad": "1080p",
-      "url": "http://15.204.246.24:8080/StudioUniversalHD/index.m3u8",
+      "url": "http://138.121.15.230:9002/STUDIO-UNIVERSAL/index.m3u8",
       "opciones": []
     },
     {
@@ -634,7 +632,7 @@
       "nombre": "TNT Latin America Pacific (1080p)",
       "id": "TNTLatinAmerica.us@Pacific",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png",
-      "grupo": "Undefined",
+      "grupo": "General",
       "calidad": "1080p",
       "url": "https://cdnbarinas.tvzamora.com/tnthd/index.m3u8",
       "opciones": []
@@ -708,7 +706,7 @@
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Universal_TV_logo.svg/960px-Universal_TV_logo.svg.png",
       "grupo": "Undefined",
       "calidad": "1080p",
-      "url": "http://15.204.246.24:8080/UniversalHD/index.m3u8",
+      "url": "http://138.121.15.230:9002/UNIVERSAL-CHANNEL/index.m3u8",
       "opciones": []
     },
     {
