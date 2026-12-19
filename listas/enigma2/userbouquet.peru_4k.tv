@@ -7,7 +7,7 @@
 #DESCRIPTION ATV (Peru) (1080p)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//190.93.224.42/ATV-SUR/index.m3u8:ATV Sur (1080p)
 #DESCRIPTION ATV Sur (1080p)
-#SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//45.171.108.253%3a8888/ATV/index.m3u8:ATV+ (1080p)
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//190.93.224.42/ATV-PLUS/index.m3u8:ATV+ (1080p)
 #DESCRIPTION ATV+ (1080p)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//181.78.8.199%3a8000/play/a0cu/index.m3u8:AXN Latin America Andes (1080p)
 #DESCRIPTION AXN Latin America Andes (1080p)
@@ -25,7 +25,7 @@
 #DESCRIPTION Comedy Central Latin America (1080p)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//45.171.64.30%3a6060/play/a032/index.m3u8:Discovery Channel Latin America (1080p)
 #DESCRIPTION Discovery Channel Latin America (1080p)
-#SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//45.171.108.253%3a8888/DISNEY_CHANNEL/index.m3u8:Disney Channel Latin America (1080p)
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//45.185.163.75%3a8000/play/a02j/index.m3u8:Disney Channel Latin America (1080p)
 #DESCRIPTION Disney Channel Latin America (1080p)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//45.185.163.75%3a8000/play/a016/index.m3u8:Disney Jr. Latin America South (1080p)
 #DESCRIPTION Disney Jr. Latin America South (1080p)
@@ -67,7 +67,7 @@
 #DESCRIPTION La Tremenda TV (1080p)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//190.93.224.42/LATINA/index.m3u8:Latina (1080p)
 #DESCRIPTION Latina (1080p)
-#SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//45.171.108.253%3a8888/LATINA/index.m3u8:Latina Clasicos (1080p)
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//redirector.rudo.video/hls-video/plus226/latina2/latina2.smil/playlist.m3u8:Latina Clasicos (1080p)
 #DESCRIPTION Latina Clasicos (1080p)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//dai.google.com/linear/hls/event/oYQGDqEGTmGdHE_fz9oLlg/master.m3u8:Latina Noticias 24/7 (1080p)
 #DESCRIPTION Latina Noticias 24/7 (1080p)
@@ -101,7 +101,7 @@
 #DESCRIPTION Onda TV (Peru) (1080p)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//138.59.227.20%3a8000/play/a05t/index.m3u8:Pakapaka (1080p)
 #DESCRIPTION Pakapaka (1080p)
-#SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//45.171.108.253%3a8888/PANAMERICANA/index.m3u8:Panamericana TV (1080p)
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//181.224.200.5%3a2277/play/kkio/index.m3u8:Panamericana TV (1080p)
 #DESCRIPTION Panamericana TV (1080p)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//190.93.224.42/PBO/index.m3u8:PBO (1080p)
 #DESCRIPTION PBO (1080p)
@@ -397,8 +397,6 @@
 #DESCRIPTION DeltaTV
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//s1.tvdatta.com%3a3978/live/diasporatvlive.m3u8:Diaspora TV
 #DESCRIPTION Diaspora TV
-#SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//45.134.141.161%3a2200/ARG/DTV_SP2/tracks-v1a1/mono.m3u8:DSports 2
-#DESCRIPTION DSports 2
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//vivatv.juanjuiserver.com%3a3349/live/frecuenciaamazonicalive.m3u8:Frecuencia Amazonica
 #DESCRIPTION Frecuencia Amazonica
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//stream.neux.site/memfs/e3f59eec-6b93-45e1-a2ab-c82381c2a9ec.m3u8:Galactica TV

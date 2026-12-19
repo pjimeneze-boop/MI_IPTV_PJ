@@ -582,30 +582,12 @@
       "opciones": []
     },
     {
-      "nombre": "DAZN F1 (1080p)",
-      "id": "DAZNF1.uk@Spain",
-      "logo": "https://i.imgur.com/yFCr5XX.png",
-      "grupo": "Sports",
-      "calidad": "1080p",
-      "url": "http://45.134.141.161:2200/ARG/Formula_1_HD/index.m3u8",
-      "opciones": []
-    },
-    {
       "nombre": "DD Sports (1080p)",
       "id": "DDSports.in@SD",
       "logo": "https://dtil.tmsimg.com/assets/s158255_ld_h15_aa.png?lock=720x540",
       "grupo": "Sports",
       "calidad": "1080p",
       "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8",
-      "opciones": []
-    },
-    {
-      "nombre": "DeporTV (1080p)",
-      "id": "DeporTV.ar@SD",
-      "logo": "https://i.imgur.com/THk9ARS.png",
-      "grupo": "Sports",
-      "calidad": "1080p",
-      "url": "http://158.172.155.130:8000/play/a09y/index.m3u8",
       "opciones": []
     },
     {
@@ -807,15 +789,6 @@
       "opciones": []
     },
     {
-      "nombre": "ESPN Premium HD (1080p)",
-      "id": "ESPNPremium.ar@HD",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/ESPN_Premium_logo.svg/960px-ESPN_Premium_logo.svg.png",
-      "grupo": "Sports",
-      "calidad": "1080p",
-      "url": "http://158.172.155.130:8000/play/a0ao/index.m3u8",
-      "opciones": []
-    },
-    {
       "nombre": "ESPN8: The Ocho (1080p)",
       "id": "ESPN8TheOcho.us@ESPN8TheOchoHD",
       "logo": "https://images.fubo.tv/channel-config-ui/station-logos/on-dark/espn_8_the_ocho_bw.png",
@@ -870,30 +843,21 @@
       "opciones": []
     },
     {
-      "nombre": "Eurosport 3 Polska (1080p)",
-      "id": "Eurosport3Polska.pl@SD",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/d/da/Eurosport_3_2022.svg/revision/latest?cb=20220418054130",
-      "grupo": "Sports",
-      "calidad": "1080p",
-      "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F5121596371c5191ed9b35",
-      "opciones": []
-    },
-    {
-      "nombre": "Eurosport 4 Polska (1080p)",
-      "id": "Eurosport4Polska.pl@SD",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/a/ae/Eurosport_4_2022.svg/revision/latest?cb=20220418053934",
-      "grupo": "Sports",
-      "calidad": "1080p",
-      "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2896573317d9d69e0e2d72",
-      "opciones": []
-    },
-    {
       "nombre": "Eurovision Sport (1080p)",
       "id": "EurovisionSport.uk@Europe",
       "logo": "https://images.ctfassets.net/2b1dkanupt14/1A1Z8Gcn2NkbJRzTjxuj6h/2c14436cdc5b78e746a256e9f0c11a70/eurovision-icon.png",
       "grupo": "Sports",
       "calidad": "1080p",
       "url": "https://amg26268-amg26268c34-amgplt0018.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg26268-amg26268c34-amgplt0018/playlist.m3u8",
+      "opciones": []
+    },
+    {
+      "nombre": "F1 Channel (1080p) [Geo-blocked]",
+      "id": "F1Channel.ie@US",
+      "logo": "https://i.imgur.com/cjXzWsI.png",
+      "grupo": "Sports",
+      "calidad": "1080p",
+      "url": "https://amg12058-c15studio-amg12058c1-lg-us-5787.playouts.now.amagi.tv/playlist.m3u8",
       "opciones": []
     },
     {
@@ -1512,6 +1476,15 @@
       "opciones": []
     },
     {
+      "nombre": "Rai Sport (1080p)",
+      "id": "RaiSport.it@SD",
+      "logo": "https://i.imgur.com/6PEevOM.png",
+      "grupo": "Sports",
+      "calidad": "1080p",
+      "url": "http://edge01.cdn.omxx.net/live/it/it/unit/rai-sport/index.m3u8",
+      "opciones": []
+    },
+    {
       "nombre": "Rally TV (1080p)",
       "id": "RallyTV.us@SD",
       "logo": "https://i.postimg.cc/WtLq2C7c/logo-Rally-Tv1.png",
@@ -1599,6 +1572,24 @@
       "grupo": "Sports",
       "calidad": "1080p",
       "url": "https://d2xeo83q8fcni6.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/SkiTV-SportsTribal/193.m3u8",
+      "opciones": []
+    },
+    {
+      "nombre": "Sky Sport Max (1080p)",
+      "id": "SkySportMax.it@SD",
+      "logo": "https://i.imgur.com/WS3JZ4F.png",
+      "grupo": "Sports",
+      "calidad": "1080p",
+      "url": "http://edge01.cdn.omxx.net/live/it/it/unit/sky-sport-max/index.m3u8",
+      "opciones": []
+    },
+    {
+      "nombre": "Sky Sport Moto GP (1080p)",
+      "id": "SkySportMotoGP.it@SD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Sky_Sport_MotoGP_-_Logo_2020.svg/960px-Sky_Sport_MotoGP_-_Logo_2020.svg.png",
+      "grupo": "Sports",
+      "calidad": "1080p",
+      "url": "http://edge01.cdn.omxx.net/live/it/it/unit/sky-sport-moto-gp/index.m3u8",
       "opciones": []
     },
     {
@@ -1959,6 +1950,24 @@
       "grupo": "Sports",
       "calidad": "1080p",
       "url": "https://d1t5afz6qed3xk.cloudfront.net/Unbeaten.m3u8",
+      "opciones": []
+    },
+    {
+      "nombre": "V Sport Motor (1080p)",
+      "id": "VSportMotor.se@SD",
+      "logo": "https://i.imgur.com/zspl8AY.png",
+      "grupo": "Sports",
+      "calidad": "1080p",
+      "url": "http://edge01.cdn.omxx.net/live/se/se/unit/v_sport_motor/index.m3u8",
+      "opciones": []
+    },
+    {
+      "nombre": "V Sport Vinter (1080p)",
+      "id": "VSportVinter.se@SD",
+      "logo": "https://i.imgur.com/1vtjktv.png",
+      "grupo": "Sports",
+      "calidad": "1080p",
+      "url": "http://edge01.cdn.omxx.net/live/se/se/unit/v_sport_vinter/index.m3u8",
       "opciones": []
     },
     {
@@ -2831,15 +2840,6 @@
       "grupo": "Sports",
       "calidad": "720p",
       "url": "https://skylivetab-new.akamaized.net/hls/live/2038781/sky2/index.m3u8",
-      "opciones": []
-    },
-    {
-      "nombre": "Sky Sports News (Ireland) (720p)",
-      "id": "SkySportsNews.ie@SD",
-      "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1314.png",
-      "grupo": "Sports",
-      "calidad": "720p",
-      "url": "http://92.118.39.47:8081/skyarena/index.m3u8",
       "opciones": []
     },
     {

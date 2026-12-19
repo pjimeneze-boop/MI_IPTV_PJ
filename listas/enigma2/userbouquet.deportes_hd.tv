@@ -127,12 +127,8 @@
 #DESCRIPTION Colimdo TV (1080p)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//streams2.sofast.tv/ptnr-yupptv/title-cricketgold/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b2048bb8-1686-4432-aa50-647245383e0c/manifest.m3u8:Cricket Gold (1080p)
 #DESCRIPTION Cricket Gold (1080p)
-#SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//45.134.141.161%3a2200/ARG/Formula_1_HD/index.m3u8:DAZN F1 (1080p)
-#DESCRIPTION DAZN F1 (1080p)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8:DD Sports (1080p)
 #DESCRIPTION DD Sports (1080p)
-#SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//158.172.155.130%3a8000/play/a09y/index.m3u8:DeporTV (1080p)
-#DESCRIPTION DeporTV (1080p)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//cdn.bulgariatv.workers.dev/diemasport.m3u8:Diema Sport (1080p)
 #DESCRIPTION Diema Sport (1080p)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//92.83.151.161%3a8808/play/a041/index.m3u8:Digi Sport 1 HD (1080p)
@@ -177,8 +173,6 @@
 #DESCRIPTION ESPN 6 Latin America (1080p)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//barinaslive1.boldmss.com/ESPN_7/ESPN_7.isml/ESPN_7.m3u8:ESPN 7 Latin America (1080p)
 #DESCRIPTION ESPN 7 Latin America (1080p)
-#SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//158.172.155.130%3a8000/play/a0ao/index.m3u8:ESPN Premium HD (1080p)
-#DESCRIPTION ESPN Premium HD (1080p)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8:ESPN8  The Ocho (1080p)
 #DESCRIPTION ESPN8  The Ocho (1080p)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//directes-tv-cat.3catdirectes.cat/live-content/esport3-hls/master.m3u8:Esport3 (1080p) [Geo-blocked]
@@ -191,12 +185,10 @@
 #DESCRIPTION Eurosport 2 (1080p)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//57.128.210.196%3a8080/263/index.m3u8:Eurosport 2 Polska (1080p)
 #DESCRIPTION Eurosport 2 Polska (1080p)
-#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F5121596371c5191ed9b35:Eurosport 3 Polska (1080p)
-#DESCRIPTION Eurosport 3 Polska (1080p)
-#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2896573317d9d69e0e2d72:Eurosport 4 Polska (1080p)
-#DESCRIPTION Eurosport 4 Polska (1080p)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//amg26268-amg26268c34-amgplt0018.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg26268-amg26268c34-amgplt0018/playlist.m3u8:Eurovision Sport (1080p)
 #DESCRIPTION Eurovision Sport (1080p)
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//amg12058-c15studio-amg12058c1-lg-us-5787.playouts.now.amagi.tv/playlist.m3u8:F1 Channel (1080p) [Geo-blocked]
+#DESCRIPTION F1 Channel (1080p) [Geo-blocked]
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//95cedebd.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fRklGQVBsdXNFbmdsaXNoX0hMUw/playlist.m3u8:FIFA+ (1080p)
 #DESCRIPTION FIFA+ (1080p)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//d12a2vxqkkh1bo.cloudfront.net/hls/main.m3u8:Fight Network (1080p)
@@ -331,6 +323,8 @@
 #DESCRIPTION Racer Network (1080p)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//amg00378-amg00378c4-freelivesports-emea-5637.playouts.now.amagi.tv/playlist.m3u8:Racer Select (1080p)
 #DESCRIPTION Racer Select (1080p)
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//edge01.cdn.omxx.net/live/it/it/unit/rai-sport/index.m3u8:Rai Sport (1080p)
+#DESCRIPTION Rai Sport (1080p)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//rally-tv-live.akamaized.net/hls/live/2117704/RallyTV-Pri/master.m3u8:Rally TV (1080p)
 #DESCRIPTION Rally TV (1080p)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/master.m3u8:Real Madrid TV English HD (1080p)
@@ -351,6 +345,10 @@
 #DESCRIPTION Sharjah Sports (1080p) [Geo-blocked]
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//d2xeo83q8fcni6.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/SkiTV-SportsTribal/193.m3u8:SKI TV (1080p) [Not 24/7]
 #DESCRIPTION SKI TV (1080p) [Not 24/7]
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//edge01.cdn.omxx.net/live/it/it/unit/sky-sport-max/index.m3u8:Sky Sport Max (1080p)
+#DESCRIPTION Sky Sport Max (1080p)
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//edge01.cdn.omxx.net/live/it/it/unit/sky-sport-moto-gp/index.m3u8:Sky Sport Moto GP (1080p)
+#DESCRIPTION Sky Sport Moto GP (1080p)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//45.228.234.9%3a8000/play/a06b/index.m3u8:Sky Sports 1 (1080p)
 #DESCRIPTION Sky Sports 1 (1080p)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//200.115.120.1%3a8000/play/ca82266/index.m3u8:Sky Sports 2 (1080p)
@@ -431,6 +429,10 @@
 #DESCRIPTION TyC Sports (1080p)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//d1t5afz6qed3xk.cloudfront.net/Unbeaten.m3u8:Unbeaten (1080p)
 #DESCRIPTION Unbeaten (1080p)
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//edge01.cdn.omxx.net/live/se/se/unit/v_sport_motor/index.m3u8:V Sport Motor (1080p)
+#DESCRIPTION V Sport Motor (1080p)
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//edge01.cdn.omxx.net/live/se/se/unit/v_sport_vinter/index.m3u8:V Sport Vinter (1080p)
+#DESCRIPTION V Sport Vinter (1080p)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//live.enfoque.media%3a5443/live/streams/vinxtv.m3u8:Vinx TV (1080p)
 #DESCRIPTION Vinx TV (1080p)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//fonbet.mediacdn.ru/live/volleyball/playlist.m3u8:Volleyball (1080p)
@@ -621,8 +623,6 @@
 #DESCRIPTION Sky Racing 1 (720p)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//skylivetab-new.akamaized.net/hls/live/2038781/sky2/index.m3u8:Sky Racing 2 (720p) [Geo-blocked]
 #DESCRIPTION Sky Racing 2 (720p) [Geo-blocked]
-#SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//92.118.39.47%3a8081/skyarena/index.m3u8:Sky Sports News (Ireland) (720p)
-#DESCRIPTION Sky Sports News (Ireland) (720p)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2241:Slopes TV (720p)
 #DESCRIPTION Slopes TV (720p)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//di-yx2saj20.vo.lswcdn.net/sportitalia/smil%3asilive24.smil/playlist.m3u8:Sportitalia 24 (720p) [Geo-blocked]

@@ -1,6 +1,6 @@
 {
   "nombre": "Perú 4K",
-  "total": 214,
+  "total": 213,
   "canales": [
     {
       "nombre": "A&E Latin America (1080p)",
@@ -44,7 +44,7 @@
       "logo": "https://upload.wikimedia.org/wikipedia/commons/5/56/ATV%2B_logo_2020.png",
       "grupo": "News",
       "calidad": "1080p",
-      "url": "http://45.171.108.253:8888/ATV/index.m3u8",
+      "url": "http://190.93.224.42/ATV-PLUS/index.m3u8",
       "opciones": []
     },
     {
@@ -125,7 +125,7 @@
       "logo": "https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg",
       "grupo": "Animation;Kids",
       "calidad": "1080p",
-      "url": "http://45.171.108.253:8888/DISNEY_CHANNEL/index.m3u8",
+      "url": "http://45.185.163.75:8000/play/a02j/index.m3u8",
       "opciones": []
     },
     {
@@ -314,7 +314,7 @@
       "logo": "https://i.imgur.com/q0dAWyj.png",
       "grupo": "Series",
       "calidad": "1080p",
-      "url": "http://45.171.108.253:8888/LATINA/index.m3u8",
+      "url": "https://redirector.rudo.video/hls-video/plus226/latina2/latina2.smil/playlist.m3u8",
       "opciones": []
     },
     {
@@ -481,7 +481,7 @@
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Logo_Panamericana_2020.png/1280px-Logo_Panamericana_2020.png",
       "grupo": "General",
       "calidad": "1080p",
-      "url": "http://45.171.108.253:8888/PANAMERICANA/index.m3u8",
+      "url": "http://181.224.200.5:2277/play/kkio/index.m3u8",
       "opciones": []
     },
     {
@@ -632,7 +632,7 @@
       "nombre": "TNT Latin America Pacific (1080p)",
       "id": "TNTLatinAmerica.us@Pacific",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png",
-      "grupo": "General",
+      "grupo": "Entertainment",
       "calidad": "1080p",
       "url": "https://cdnbarinas.tvzamora.com/tnthd/index.m3u8",
       "opciones": []
@@ -1807,15 +1807,6 @@
       "grupo": "Culture",
       "calidad": null,
       "url": "https://s1.tvdatta.com:3978/live/diasporatvlive.m3u8",
-      "opciones": []
-    },
-    {
-      "nombre": "DSports 2",
-      "id": "DSports2.us@Panregional",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/DIRECTV_Sports_2_Latin_America_%282018%29.svg/960px-DIRECTV_Sports_2_Latin_America_%282018%29.svg.png",
-      "grupo": "Sports",
-      "calidad": null,
-      "url": "http://45.134.141.161:2200/ARG/DTV_SP2/tracks-v1a1/mono.m3u8",
       "opciones": []
     },
     {
