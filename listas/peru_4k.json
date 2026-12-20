@@ -1,6 +1,6 @@
 {
   "nombre": "Perú 4K",
-  "total": 213,
+  "total": 214,
   "canales": [
     {
       "nombre": "A&E Latin America (1080p)",
@@ -1103,6 +1103,15 @@
       "grupo": "Music",
       "calidad": "720p",
       "url": "https://play.folkloretv.pe/StreamSD/index.m3u8",
+      "opciones": []
+    },
+    {
+      "nombre": "Hola! TV Latin America (720p)",
+      "id": "HolaTVLatinAmerica.us@Panregional",
+      "logo": "https://i.imgur.com/i0Qexxd.png",
+      "grupo": "Entertainment",
+      "calidad": "720p",
+      "url": "https://streaming.onnethn.com/HOLA_TV/playlist.m3u8",
       "opciones": []
     },
     {

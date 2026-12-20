@@ -241,6 +241,8 @@
 #DESCRIPTION ECO Television (720p)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//play.folkloretv.pe/StreamSD/index.m3u8:Folklore TV (720p)
 #DESCRIPTION Folklore TV (720p)
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//streaming.onnethn.com/HOLA_TV/playlist.m3u8:Hola! TV Latin America (720p)
+#DESCRIPTION Hola! TV Latin America (720p)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//live-evg5.tv360.bitel.com.pe/bitel/imperialSRT/playlist.m3u8:Imperial Television (720p)
 #DESCRIPTION Imperial Television (720p)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//video2.lhdserver.es/cableperu/live.m3u8:Intuitiva TV (720p)
