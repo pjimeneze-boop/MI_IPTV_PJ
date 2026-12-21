@@ -467,15 +467,6 @@
       "opciones": []
     },
     {
-      "nombre": "Pakapaka (1080p)",
-      "id": "Pakapaka.ar@SD",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Paka-Paka-2025.svg/1920px-Paka-Paka-2025.svg.png",
-      "grupo": "Kids",
-      "calidad": "1080p",
-      "url": "http://138.59.227.20:8000/play/a05t/index.m3u8",
-      "opciones": []
-    },
-    {
       "nombre": "Panamericana TV (1080p)",
       "id": "PanamericanaTV.pe@SD",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Logo_Panamericana_2020.png/1280px-Logo_Panamericana_2020.png",
@@ -967,7 +958,7 @@
       "logo": "https://i.imgur.com/Kfdkm06.png",
       "grupo": "General",
       "calidad": "720p",
-      "url": "https://play.agenciastreaming.com:8081/tvwanka/tracks-v1/index.fmp4.m3u8",
+      "url": "https://live-evg11.tv360.bitel.com.pe/bitel/tvwanka/playlist.m3u8",
       "opciones": []
     },
     {
@@ -1085,6 +1076,15 @@
       "grupo": "General",
       "calidad": "720p",
       "url": "https://live-evg7.tv360.bitel.com.pe/bitel/sabormixtvSRT/playlist.m3u8",
+      "opciones": []
+    },
+    {
+      "nombre": "E! Latin America Andes (720p)",
+      "id": "ELatinAmerica.us@Andes",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/E%21_Logo_2012.svg/500px-E%21_Logo_2012.svg.png",
+      "grupo": "Entertainment;News",
+      "calidad": "720p",
+      "url": "https://streaming.onnethn.com/E_ENTERTAINMENT/playlist.m3u8",
       "opciones": []
     },
     {

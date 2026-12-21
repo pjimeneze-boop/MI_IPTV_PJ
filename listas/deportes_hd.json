@@ -1,6 +1,6 @@
 {
   "nombre": "Deportes HD",
-  "total": 345,
+  "total": 357,
   "canales": [
     {
       "nombre": "TRT Spor (1440p) [Geo-blocked]",
@@ -600,6 +600,24 @@
       "opciones": []
     },
     {
+      "nombre": "DAZN 3 Spain (1080p)",
+      "id": "DAZN3.uk@Spain",
+      "logo": "https://i.imgur.com/2rXsq2m.png",
+      "grupo": "Sports",
+      "calidad": "1080p",
+      "url": "http://edge02.cdn.omxx.net/live/es/es/unit/dazn_3/index.m3u8",
+      "opciones": []
+    },
+    {
+      "nombre": "DAZN F1 (1080p)",
+      "id": "DAZNF1.uk@Spain",
+      "logo": "https://i.imgur.com/yFCr5XX.png",
+      "grupo": "Sports",
+      "calidad": "1080p",
+      "url": "http://edge02.cdn.omxx.net/live/es/es/unit/dazn_f1_fhd/index.m3u8",
+      "opciones": []
+    },
+    {
       "nombre": "DD Sports (1080p)",
       "id": "DDSports.in@SD",
       "logo": "https://dtil.tmsimg.com/assets/s158255_ld_h15_aa.png?lock=720x540",
@@ -723,6 +741,24 @@
       "grupo": "Sports",
       "calidad": "1080p",
       "url": "http://181.78.197.59:8000/play/a07z/index.m3u8",
+      "opciones": []
+    },
+    {
+      "nombre": "ESPN (United States) (1080p)",
+      "id": "ESPN.us@SD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
+      "grupo": "Sports",
+      "calidad": "1080p",
+      "url": "http://23.237.104.27:8080/USA_ESPN1/index.m3u8",
+      "opciones": []
+    },
+    {
+      "nombre": "ESPN 2 (1080p)",
+      "id": "ESPN2.us@SD",
+      "logo": "https://i.imgur.com/00tsvjE.png",
+      "grupo": "Sports",
+      "calidad": "1080p",
+      "url": "http://23.237.104.27:8080/USA_ESPN2/index.m3u8",
       "opciones": []
     },
     {
@@ -933,12 +969,12 @@
       "opciones": []
     },
     {
-      "nombre": "Fox Sports (1080p)",
-      "id": "FoxSports.ar@SD",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/FOX_Sports_logo.svg/960px-FOX_Sports_logo.svg.png",
+      "nombre": "Fox Sports 2 (1080p)",
+      "id": "FoxSports2.us@HD",
+      "logo": "https://imgx.fubo.tv/station_logos/fs2_c.png",
       "grupo": "Sports",
       "calidad": "1080p",
-      "url": "http://138.59.227.20:8000/play/a085/index.m3u8",
+      "url": "http://23.237.104.27:8080/USA_FS1/index.m3u8",
       "opciones": []
     },
     {
@@ -975,15 +1011,6 @@
       "grupo": "Sports",
       "calidad": "1080p",
       "url": "http://185.121.1.163:8083/FootballHD/index.m3u8",
-      "opciones": []
-    },
-    {
-      "nombre": "FUTV (1080p)",
-      "id": "FUTV.cr@SD",
-      "logo": "https://i.imgur.com/f8BkLql.png",
-      "grupo": "Sports",
-      "calidad": "1080p",
-      "url": "http://45.228.234.9:8000/play/a06o/index.m3u8",
       "opciones": []
     },
     {
@@ -1314,6 +1341,24 @@
       "opciones": []
     },
     {
+      "nombre": "NESN (1080p)",
+      "id": "NESN.us@SD",
+      "logo": "https://i.imgur.com/Lv1bUG5.png",
+      "grupo": "Sports",
+      "calidad": "1080p",
+      "url": "http://23.237.104.106:8080/USA_NESN/index.m3u8",
+      "opciones": []
+    },
+    {
+      "nombre": "NFL Network (1080p)",
+      "id": "NFLNetwork.us@SD",
+      "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/8/8f/NFL_Network_logo.svg/960px-NFL_Network_logo.svg.png",
+      "grupo": "Sports",
+      "calidad": "1080p",
+      "url": "http://23.237.104.27:8080/USA_NFL_NETWORK/index.m3u8",
+      "opciones": []
+    },
+    {
       "nombre": "NHL Network (1080p)",
       "id": "NHLNetwork.us@SD",
       "logo": "https://i.imgur.com/UNZ8bef.png",
@@ -1413,7 +1458,16 @@
       "opciones": []
     },
     {
-      "nombre": "Premier Sports 2 (1080p)",
+      "nombre": "Premier Sports 1 (1080p)",
+      "id": "PremierSports1.ie@SD",
+      "logo": "https://i.imgur.com/eOybZMU.png",
+      "grupo": "Sports",
+      "calidad": "1080p",
+      "url": "http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports/index.m3u8",
+      "opciones": []
+    },
+    {
+      "nombre": "Premier Sports 2 (Philippines) (1080p)",
       "id": "PremierSports2.ph@SD",
       "logo": "https://i.imgur.com/UQeXWd2.png",
       "grupo": "Sports",
@@ -1617,15 +1671,6 @@
       "grupo": "Sports",
       "calidad": "1080p",
       "url": "http://edge01.cdn.omxx.net/live/it/it/unit/sky-sport-uno/index.m3u8",
-      "opciones": []
-    },
-    {
-      "nombre": "Sky Sports 1 (1080p)",
-      "id": "SkySports1.mx@SD",
-      "logo": "https://i.imgur.com/9onSfMi.png",
-      "grupo": "Sports",
-      "calidad": "1080p",
-      "url": "http://45.228.234.9:8000/play/a06b/index.m3u8",
       "opciones": []
     },
     {
@@ -2066,7 +2111,7 @@
       "logo": "https://provider-static.plex.tv/epg/cms/production/acf3d1d8-c53e-49ca-86e9-0d9410b106b4/Willow_Sports_dark_Background_1500_1000_color.png",
       "grupo": "Sports",
       "calidad": "1080p",
-      "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8",
+      "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8",
       "opciones": []
     },
     {
@@ -2103,6 +2148,42 @@
       "grupo": "Sports",
       "calidad": "1080p",
       "url": "https://d2e00kr7m9coe4.cloudfront.net/scheduler/scheduleMaster/406.m3u8",
+      "opciones": []
+    },
+    {
+      "nombre": "Ziggo Sport 2 (1080p)",
+      "id": "ZiggoSport2.nl@HD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Ziggo_Sport_logo.svg/960px-Ziggo_Sport_logo.svg.png",
+      "grupo": "Sports",
+      "calidad": "1080p",
+      "url": "http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_2/index.m3u8",
+      "opciones": []
+    },
+    {
+      "nombre": "Ziggo Sport 3 (1080p)",
+      "id": "ZiggoSport3.nl@HD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Ziggo_Sport_logo.svg/960px-Ziggo_Sport_logo.svg.png",
+      "grupo": "Sports",
+      "calidad": "1080p",
+      "url": "http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_3/index.m3u8",
+      "opciones": []
+    },
+    {
+      "nombre": "Ziggo Sport 6 (1080p)",
+      "id": "ZiggoSport6.nl@HD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Ziggo_Sport_logo.svg/960px-Ziggo_Sport_logo.svg.png",
+      "grupo": "Sports",
+      "calidad": "1080p",
+      "url": "http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_6/index.m3u8",
+      "opciones": []
+    },
+    {
+      "nombre": "Ziggo Sport SD (1080p)",
+      "id": "ZiggoSport.nl@SD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Ziggo_Sport_logo.svg/960px-Ziggo_Sport_logo.svg.png",
+      "grupo": "Sports",
+      "calidad": "1080p",
+      "url": "http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_1/index.m3u8",
       "opciones": []
     },
     {
@@ -2412,30 +2493,21 @@
       "opciones": []
     },
     {
-      "nombre": "ESPN (United States) (720p) [Geo-blocked]",
-      "id": "ESPN.us@SD",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
-      "grupo": "Sports",
-      "calidad": "720p",
-      "url": "http://212.5.144.156:8080/espn/index.m3u8",
-      "opciones": []
-    },
-    {
-      "nombre": "ESPN 2 HD (720p)",
-      "id": "ESPN2.us@HD",
-      "logo": "https://i.imgur.com/00tsvjE.png",
-      "grupo": "Sports",
-      "calidad": "720p",
-      "url": "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8",
-      "opciones": []
-    },
-    {
-      "nombre": "ESPNU HD (720p)",
-      "id": "ESPNU.us@HD",
+      "nombre": "ESPNU (720p)",
+      "id": "ESPNU.us@SD",
       "logo": "https://i.imgur.com/HiBrysh.png",
       "grupo": "Sports",
       "calidad": "720p",
-      "url": "http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8",
+      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/espnu/index.m3u8",
+      "opciones": []
+    },
+    {
+      "nombre": "FanDuel TV (720p)",
+      "id": "FanDuelTV.us@SD",
+      "logo": "https://i.imgur.com/YPHrFU0.png",
+      "grupo": "Sports",
+      "calidad": "720p",
+      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/fox_sports_racing/index.m3u8",
       "opciones": []
     },
     {
@@ -2490,6 +2562,15 @@
       "grupo": "Sports",
       "calidad": "720p",
       "url": "https://master.tucableip.com/ftvhd/index.m3u8",
+      "opciones": []
+    },
+    {
+      "nombre": "FUTV (720p)",
+      "id": "FUTV.cr@SD",
+      "logo": "https://i.imgur.com/f8BkLql.png",
+      "grupo": "Sports",
+      "calidad": "720p",
+      "url": "http://186.33.57.100:8000/play/a179/index.m3u8",
       "opciones": []
     },
     {
@@ -2843,6 +2924,15 @@
       "opciones": []
     },
     {
+      "nombre": "Premier Sports 2 (Ireland) (720p)",
+      "id": "PremierSports2.ie@SD",
+      "logo": "https://i.imgur.com/Fx1n84p.png",
+      "grupo": "Sports",
+      "calidad": "720p",
+      "url": "http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports_2_hd/index.m3u8",
+      "opciones": []
+    },
+    {
       "nombre": "Realitatea Sportiva (720p)",
       "id": "RealitateaSportiva.ro@SD",
       "logo": "https://i.imgur.com/BaEyZto.png",
@@ -3137,6 +3227,24 @@
       "grupo": "Sports",
       "calidad": "720p",
       "url": "http://23.237.104.106:8080/USA_YES_NETWORK/index.m3u8",
+      "opciones": []
+    },
+    {
+      "nombre": "Ziggo Sport 4 (720p)",
+      "id": "ZiggoSport4.nl@HD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Ziggo_Sport_logo.svg/960px-Ziggo_Sport_logo.svg.png",
+      "grupo": "Sports",
+      "calidad": "720p",
+      "url": "http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_4/index.m3u8",
+      "opciones": []
+    },
+    {
+      "nombre": "Ziggo Sport 5 (720p)",
+      "id": "ZiggoSport5.nl@HD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Ziggo_Sport_logo.svg/960px-Ziggo_Sport_logo.svg.png",
+      "grupo": "Sports",
+      "calidad": "720p",
+      "url": "http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_5/index.m3u8",
       "opciones": []
     }
   ]
