@@ -1,6 +1,6 @@
 {
   "nombre": "Perú 4K",
-  "total": 214,
+  "total": 215,
   "canales": [
     {
       "nombre": "A&E Latin America (1080p)",
@@ -21,7 +21,16 @@
       "opciones": []
     },
     {
-      "nombre": "ATV (Peru) (1080p)",
+      "nombre": "Animal Planet Latin America HD (1080p)",
+      "id": "AnimalPlanetLatinAmerica.us@HD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png",
+      "grupo": "Documentary",
+      "calidad": "1080p",
+      "url": "https://cdnbarinas.tvzamora.com/animal_planet/index.m3u8",
+      "opciones": []
+    },
+    {
+      "nombre": "ATV (1080p)",
       "id": "ATV.pe@SD",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/ATV_Peru_2025.svg/1920px-ATV_Peru_2025.svg.png",
       "grupo": "General",
@@ -210,7 +219,7 @@
       "opciones": []
     },
     {
-      "nombre": "Global TV (Peru) (1080p)",
+      "nombre": "Global TV (1080p)",
       "id": "GlobalTV.pe@SD",
       "logo": "https://i.imgur.com/yuEou9C.png",
       "grupo": "General",
@@ -255,7 +264,7 @@
       "opciones": []
     },
     {
-      "nombre": "Justicia TV (Peru) (1080p)",
+      "nombre": "Justicia TV (1080p)",
       "id": "JusticiaTV.pe@SD",
       "logo": "https://i.imgur.com/VOjLXJd.png",
       "grupo": "Legislative",
@@ -336,7 +345,7 @@
       "opciones": []
     },
     {
-      "nombre": "like Gecko) Chrome/124.0.0.0 Safari/537.36\" group-title=\"General\",Antena 1 (Peru) (1080p)",
+      "nombre": "like Gecko) Chrome/124.0.0.0 Safari/537.36\" group-title=\"General\",Antena 1 (1080p)",
       "id": "Antena1.pe@SD",
       "logo": "https://i.imgur.com/Bt0yGtw.jpeg",
       "grupo": "",
@@ -369,7 +378,7 @@
       ]
     },
     {
-      "nombre": "like Gecko) Chrome/150.0.0.0 Safari/537.36\" group-title=\"General\",Juntos TV (Peru) (1080p)",
+      "nombre": "like Gecko) Chrome/150.0.0.0 Safari/537.36\" group-title=\"General\",Juntos TV (1080p)",
       "id": "JuntosTV.pe@SD",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Juntos_TV_Logo.png",
       "grupo": "",
@@ -458,7 +467,7 @@
       "opciones": []
     },
     {
-      "nombre": "Onda TV (Peru) (1080p)",
+      "nombre": "Onda TV (1080p)",
       "id": "OndaTV.pe@SD",
       "logo": "https://i.imgur.com/gbjdiLW.jpeg",
       "grupo": "General",
@@ -683,7 +692,7 @@
       "opciones": []
     },
     {
-      "nombre": "Unitel (Peru) (1080p)",
+      "nombre": "Unitel (1080p)",
       "id": "Unitel.pe@SD",
       "logo": "https://i.imgur.com/F0PWpyc.png",
       "grupo": "General",
@@ -782,7 +791,7 @@
       "opciones": []
     },
     {
-      "nombre": "Agro TV (Peru) (720p)",
+      "nombre": "Agro TV (720p)",
       "id": "AgroTV.pe@SD",
       "logo": "https://i.imgur.com/1uLGa3w.png",
       "grupo": "Outdoor",
@@ -935,12 +944,12 @@
       "opciones": []
     },
     {
-      "nombre": "Cadena TV (720p) [Not 24/7]",
-      "id": "CadenaTV.pe@HD",
+      "nombre": "Cadena TV SD (720p)",
+      "id": "CadenaTV.pe@SD",
       "logo": "https://i.imgur.com/stvzqzd.png",
       "grupo": "Undefined",
       "calidad": "720p",
-      "url": "https://tv.bitstreaming.net:3789/live/cdntvlive.m3u8",
+      "url": "https://live-evg10.tv360.bitel.com.pe/bitel/cadenatv/playlist.m3u8",
       "opciones": []
     },
     {
@@ -1070,7 +1079,7 @@
       "opciones": []
     },
     {
-      "nombre": "DTV (Peru) (720p)",
+      "nombre": "DTV (720p)",
       "id": "DTV.pe@SD",
       "logo": "https://i.imgur.com/OSvegAq.png",
       "grupo": "General",
@@ -1259,7 +1268,7 @@
       "opciones": []
     },
     {
-      "nombre": "Neo TV (Peru) (720p)",
+      "nombre": "Neo TV (720p)",
       "id": "NeoTV.pe@SD",
       "logo": "https://i.imgur.com/bS5JtYX.jpeg",
       "grupo": "Entertainment",
@@ -1432,7 +1441,7 @@
       "opciones": []
     },
     {
-      "nombre": "RTP (Peru) (720p)",
+      "nombre": "RTP (720p)",
       "id": "RTP.pe@SD",
       "logo": "https://i.imgur.com/nHMqAHn.jpeg",
       "grupo": "General",
@@ -1459,7 +1468,7 @@
       "opciones": []
     },
     {
-      "nombre": "SolTV (Peru) (720p)",
+      "nombre": "SolTV (720p)",
       "id": "SolTV.pe@SD",
       "logo": "https://i.imgur.com/GtNkuAc.png",
       "grupo": "Undefined",
@@ -1486,7 +1495,7 @@
       "opciones": []
     },
     {
-      "nombre": "Super Canal (Peru) (720p)",
+      "nombre": "Super Canal (720p)",
       "id": "SuperCanal.pe@SD",
       "logo": "https://i.imgur.com/eotfCMd.png",
       "grupo": "Undefined",
