@@ -1,6 +1,6 @@
 {
   "nombre": "Perú 4K",
-  "total": 215,
+  "total": 211,
   "canales": [
     {
       "nombre": "A&E Latin America (1080p)",
@@ -26,11 +26,11 @@
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png",
       "grupo": "Documentary",
       "calidad": "1080p",
-      "url": "https://cdnbarinas.tvzamora.com/animal_planet/index.m3u8",
+      "url": "http://200.50.155.180:8010/play/animal/index.m3u8",
       "opciones": []
     },
     {
-      "nombre": "ATV (1080p)",
+      "nombre": "ATV (Peru) (1080p)",
       "id": "ATV.pe@SD",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/ATV_Peru_2025.svg/1920px-ATV_Peru_2025.svg.png",
       "grupo": "General",
@@ -156,6 +156,15 @@
       "opciones": []
     },
     {
+      "nombre": "ESPN 4 Latin America (1080p)",
+      "id": "ESPN4LatinAmerica.us@South",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png",
+      "grupo": "Sports",
+      "calidad": "1080p",
+      "url": "http://38.250.174.39:8199/play/a03i/index.m3u8",
+      "opciones": []
+    },
+    {
       "nombre": "ESPN 5 Latin America (1080p)",
       "id": "ESPN5LatinAmerica.us@South",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/ESPN_5_logo.svg/960px-ESPN_5_logo.svg.png",
@@ -171,15 +180,6 @@
       "grupo": "Sports",
       "calidad": "1080p",
       "url": "http://38.250.174.39:8199/play/a01a/index.m3u8",
-      "opciones": []
-    },
-    {
-      "nombre": "ESPN 7 Latin America (1080p)",
-      "id": "ESPN7LatinAmerica.us@SD",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/ESPN_7_logo.svg/960px-ESPN_7_logo.svg.png",
-      "grupo": "Sports",
-      "calidad": "1080p",
-      "url": "https://barinaslive1.boldmss.com/ESPN_7/ESPN_7.isml/ESPN_7.m3u8",
       "opciones": []
     },
     {
@@ -219,7 +219,7 @@
       "opciones": []
     },
     {
-      "nombre": "Global TV (1080p)",
+      "nombre": "Global TV (Peru) (1080p)",
       "id": "GlobalTV.pe@SD",
       "logo": "https://i.imgur.com/yuEou9C.png",
       "grupo": "General",
@@ -264,7 +264,7 @@
       "opciones": []
     },
     {
-      "nombre": "Justicia TV (1080p)",
+      "nombre": "Justicia TV (Peru) (1080p)",
       "id": "JusticiaTV.pe@SD",
       "logo": "https://i.imgur.com/VOjLXJd.png",
       "grupo": "Legislative",
@@ -345,7 +345,7 @@
       "opciones": []
     },
     {
-      "nombre": "like Gecko) Chrome/124.0.0.0 Safari/537.36\" group-title=\"General\",Antena 1 (1080p)",
+      "nombre": "like Gecko) Chrome/124.0.0.0 Safari/537.36\" group-title=\"General\",Antena 1 (Peru) (1080p)",
       "id": "Antena1.pe@SD",
       "logo": "https://i.imgur.com/Bt0yGtw.jpeg",
       "grupo": "",
@@ -378,7 +378,7 @@
       ]
     },
     {
-      "nombre": "like Gecko) Chrome/150.0.0.0 Safari/537.36\" group-title=\"General\",Juntos TV (1080p)",
+      "nombre": "like Gecko) Chrome/150.0.0.0 Safari/537.36\" group-title=\"General\",Juntos TV (Peru) (1080p)",
       "id": "JuntosTV.pe@SD",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Juntos_TV_Logo.png",
       "grupo": "",
@@ -386,39 +386,6 @@
       "url": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/juntos_tv.stream/playlist.m3u8",
       "opciones": [
         "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36"
-      ]
-    },
-    {
-      "nombre": "like Gecko) Chrome/154.0.0.0 Safari/537.36\" group-title=\"Sports\",ESPN 4 Latin America (1080p)",
-      "id": "ESPN4LatinAmerica.us@South",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png",
-      "grupo": "",
-      "calidad": "1080p",
-      "url": "https://360tv-live1.boldmss.com/ESPN_4/ESPN_4.isml/ESPN_4.m3u8",
-      "opciones": [
-        "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-      ]
-    },
-    {
-      "nombre": "like Gecko) Chrome/154.0.0.0 Safari/537.36\" group-title=\"Sports\",ESPN Latin America (1080p)",
-      "id": "ESPNLatinAmerica.us@South",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
-      "grupo": "",
-      "calidad": "1080p",
-      "url": "https://360tv-live1.boldmss.com/ESPN/ESPN.isml/ESPN.m3u8",
-      "opciones": [
-        "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-      ]
-    },
-    {
-      "nombre": "like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36\" group-title=\"Animation;Kids\",Cartoon Network Latin America South Pacific (1080p)",
-      "id": "CartoonNetworkLatinAmerica.us@SouthPacific",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
-      "grupo": "",
-      "calidad": "1080p",
-      "url": "https://cdnbarinas.tvzamora.com/cartoon_network/index.m3u8",
-      "opciones": [
-        "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36"
       ]
     },
     {
@@ -467,7 +434,7 @@
       "opciones": []
     },
     {
-      "nombre": "Onda TV (1080p)",
+      "nombre": "Onda TV (Peru) (1080p)",
       "id": "OndaTV.pe@SD",
       "logo": "https://i.imgur.com/gbjdiLW.jpeg",
       "grupo": "General",
@@ -634,7 +601,7 @@
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png",
       "grupo": "Entertainment",
       "calidad": "1080p",
-      "url": "https://cdnbarinas.tvzamora.com/tnthd/index.m3u8",
+      "url": "http://38.250.174.39:8199/play/a03b/index.m3u8",
       "opciones": []
     },
     {
@@ -692,7 +659,7 @@
       "opciones": []
     },
     {
-      "nombre": "Unitel (1080p)",
+      "nombre": "Unitel (Peru) (1080p)",
       "id": "Unitel.pe@SD",
       "logo": "https://i.imgur.com/F0PWpyc.png",
       "grupo": "General",
@@ -733,7 +700,7 @@
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Warner_Channel_2026.svg/960px-Warner_Channel_2026.svg.png",
       "grupo": "Movies",
       "calidad": "1080p",
-      "url": "https://cdnbarinas.tvzamora.com/warner/index.m3u8",
+      "url": "http://38.250.174.39:8199/play/a03u/index.m3u8",
       "opciones": []
     },
     {
@@ -791,7 +758,7 @@
       "opciones": []
     },
     {
-      "nombre": "Agro TV (720p)",
+      "nombre": "Agro TV (Peru) (720p)",
       "id": "AgroTV.pe@SD",
       "logo": "https://i.imgur.com/1uLGa3w.png",
       "grupo": "Outdoor",
@@ -842,6 +809,15 @@
       "grupo": "Music",
       "calidad": "720p",
       "url": "https://live-evg8.tv360.bitel.com.pe/bitel/andinatvSRT/playlist.m3u8",
+      "opciones": []
+    },
+    {
+      "nombre": "Antares Television (720p) [Not 24/7]",
+      "id": "AntaresTelevision.pe@SD",
+      "logo": "https://i.imgur.com/05gwtk2.png",
+      "grupo": "Entertainment",
+      "calidad": "720p",
+      "url": "https://5c3fb01839654.streamlock.net:1963/iptvantares/liveantarestv/playlist.m3u8",
       "opciones": []
     },
     {
@@ -944,12 +920,12 @@
       "opciones": []
     },
     {
-      "nombre": "Cadena TV SD (720p)",
-      "id": "CadenaTV.pe@SD",
+      "nombre": "Cadena TV (720p) [Not 24/7]",
+      "id": "CadenaTV.pe@HD",
       "logo": "https://i.imgur.com/stvzqzd.png",
       "grupo": "Undefined",
       "calidad": "720p",
-      "url": "https://live-evg10.tv360.bitel.com.pe/bitel/cadenatv/playlist.m3u8",
+      "url": "https://tv.bitstreaming.net:3789/live/cdntvlive.m3u8",
       "opciones": []
     },
     {
@@ -1079,7 +1055,7 @@
       "opciones": []
     },
     {
-      "nombre": "DTV (720p)",
+      "nombre": "DTV (Peru) (720p)",
       "id": "DTV.pe@SD",
       "logo": "https://i.imgur.com/OSvegAq.png",
       "grupo": "General",
@@ -1268,7 +1244,7 @@
       "opciones": []
     },
     {
-      "nombre": "Neo TV (720p)",
+      "nombre": "Neo TV (Peru) (720p)",
       "id": "NeoTV.pe@SD",
       "logo": "https://i.imgur.com/bS5JtYX.jpeg",
       "grupo": "Entertainment",
@@ -1441,7 +1417,7 @@
       "opciones": []
     },
     {
-      "nombre": "RTP (720p)",
+      "nombre": "RTP (Peru) (720p)",
       "id": "RTP.pe@SD",
       "logo": "https://i.imgur.com/nHMqAHn.jpeg",
       "grupo": "General",
@@ -1468,7 +1444,7 @@
       "opciones": []
     },
     {
-      "nombre": "SolTV (720p)",
+      "nombre": "SolTV (Peru) (720p)",
       "id": "SolTV.pe@SD",
       "logo": "https://i.imgur.com/GtNkuAc.png",
       "grupo": "Undefined",
@@ -1495,7 +1471,7 @@
       "opciones": []
     },
     {
-      "nombre": "Super Canal (720p)",
+      "nombre": "Super Canal (Peru) (720p)",
       "id": "SuperCanal.pe@SD",
       "logo": "https://i.imgur.com/eotfCMd.png",
       "grupo": "Undefined",
@@ -1639,15 +1615,6 @@
       "opciones": []
     },
     {
-      "nombre": "Uchu TV (720p)",
-      "id": "UchuTV.pe@SD",
-      "logo": "https://i.imgur.com/xYGkUR9.png",
-      "grupo": "General",
-      "calidad": "720p",
-      "url": "https://live-evg11.tv360.bitel.com.pe/bitel/ucayalitvSRT/playlist.m3u8",
-      "opciones": []
-    },
-    {
       "nombre": "Unicentro TV (720p)",
       "id": "UnicentroTV.pe@SD",
       "logo": "https://i.imgur.com/lhewC3K.png",
@@ -1780,15 +1747,6 @@
       "grupo": "General",
       "calidad": null,
       "url": "https://servilive.com:3199/live/amazoniatvlive.m3u8",
-      "opciones": []
-    },
-    {
-      "nombre": "Antares Television",
-      "id": "AntaresTelevision.pe@SD",
-      "logo": "https://i.imgur.com/05gwtk2.png",
-      "grupo": "Entertainment",
-      "calidad": null,
-      "url": "https://5949aa132c8fb.streamlock.net:1963/iptvantares/liveantarestv/playlist.m3u8",
       "opciones": []
     },
     {
