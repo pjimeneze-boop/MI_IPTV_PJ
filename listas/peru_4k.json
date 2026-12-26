@@ -8,7 +8,7 @@
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/A%26E_Network_logo.svg/960px-A%26E_Network_logo.svg.png",
       "grupo": "Entertainment",
       "calidad": "1080p",
-      "url": "http://138.121.15.230:9002/A&E/index.m3u8",
+      "url": "http://38.250.174.39:8199/play/a012/index.m3u8",
       "opciones": []
     },
     {
@@ -17,7 +17,7 @@
       "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Am%C3%A9rica_HD.svg/960px-Am%C3%A9rica_HD.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
       "grupo": "General",
       "calidad": "1080p",
-      "url": "http://190.93.224.42/AMERICA-TV/index.m3u8",
+      "url": "http://38.250.174.39:8199/play/a017/index.m3u8",
       "opciones": []
     },
     {
@@ -35,7 +35,7 @@
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/ATV_Peru_2025.svg/1920px-ATV_Peru_2025.svg.png",
       "grupo": "General",
       "calidad": "1080p",
-      "url": "http://190.93.224.42/ATV/index.m3u8",
+      "url": "http://38.250.174.39:8199/play/a03x/index.m3u8",
       "opciones": []
     },
     {
@@ -62,7 +62,7 @@
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png",
       "grupo": "Movies",
       "calidad": "1080p",
-      "url": "http://181.78.8.199:8000/play/a0cu/index.m3u8",
+      "url": "http://38.250.174.39:8199/play/a03e/index.m3u8",
       "opciones": []
     },
     {
@@ -98,7 +98,7 @@
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png",
       "grupo": "Movies",
       "calidad": "1080p",
-      "url": "http://138.121.15.230:9002/CINECANAL/index.m3u8",
+      "url": "http://38.250.174.39:8199/play/a03c/index.m3u8",
       "opciones": []
     },
     {
@@ -116,7 +116,7 @@
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png",
       "grupo": "Comedy",
       "calidad": "1080p",
-      "url": "http://190.93.224.42/COMEDY-CENTRAL/index.m3u8",
+      "url": "http://38.250.174.39:8199/play/a01d/index.m3u8",
       "opciones": []
     },
     {
@@ -134,7 +134,7 @@
       "logo": "https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg",
       "grupo": "Animation;Kids",
       "calidad": "1080p",
-      "url": "http://45.185.163.75:8000/play/a02j/index.m3u8",
+      "url": "http://38.250.174.39:8199/play/a03h/index.m3u8",
       "opciones": []
     },
     {
@@ -179,7 +179,7 @@
       "logo": "https://i.imgur.com/pu0BSB7.png",
       "grupo": "News",
       "calidad": "1080p",
-      "url": "http://190.93.224.42/EXITOSA/index.m3u8",
+      "url": "http://38.250.174.39:8199/play/a03p/index.m3u8",
       "opciones": []
     },
     {
@@ -215,7 +215,7 @@
       "logo": "https://i.imgur.com/yuEou9C.png",
       "grupo": "General",
       "calidad": "1080p",
-      "url": "http://190.93.224.42/GLOBAL/index.m3u8",
+      "url": "http://38.250.174.39:8199/play/a03z/index.m3u8",
       "opciones": []
     },
     {
@@ -278,7 +278,7 @@
       "logo": "https://i.imgur.com/2fziU2B.png",
       "grupo": "Sports",
       "calidad": "1080p",
-      "url": "http://190.93.224.42/LIGA-1-MAX/index.m3u8",
+      "url": "http://186.33.57.100:8000/play/a2lc/index.m3u8",
       "opciones": []
     },
     {
@@ -385,7 +385,7 @@
       "logo": "https://i.imgur.com/Zt3iE86.png",
       "grupo": "Sports",
       "calidad": "1080p",
-      "url": "http://195.178.110.110/movistar/index.m3u8",
+      "url": "http://186.33.57.100:8000/play/a2m7/index.m3u8",
       "opciones": []
     },
     {
@@ -439,7 +439,7 @@
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Logo_Panamericana_2020.png/1280px-Logo_Panamericana_2020.png",
       "grupo": "General",
       "calidad": "1080p",
-      "url": "http://181.224.200.5:2277/play/kkio/index.m3u8",
+      "url": "http://38.250.174.39:8199/play/a03w/index.m3u8",
       "opciones": []
     },
     {
@@ -484,7 +484,7 @@
       "logo": "https://upload.wikimedia.org/wikipedia/commons/3/36/RPP_logo.png",
       "grupo": "News",
       "calidad": "1080p",
-      "url": "http://190.93.224.42/RPP/index.m3u8",
+      "url": "http://38.250.174.39:8199/play/a03y/index.m3u8",
       "opciones": []
     },
     {
@@ -538,7 +538,7 @@
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/StudioUniversal2016.png/960px-StudioUniversal2016.png",
       "grupo": "Undefined",
       "calidad": "1080p",
-      "url": "http://138.121.15.230:9002/STUDIO-UNIVERSAL/index.m3u8",
+      "url": "http://38.250.174.39:8199/play/a010/index.m3u8",
       "opciones": []
     },
     {
@@ -628,7 +628,7 @@
       "logo": "https://i.imgur.com/6io0IrX.png",
       "grupo": "General",
       "calidad": "1080p",
-      "url": "http://181.224.200.5:2277/play/a0dx/index.m3u8",
+      "url": "http://38.250.174.39:8199/play/a03n/index.m3u8",
       "opciones": []
     },
     {
@@ -664,7 +664,7 @@
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Universal_TV_logo.svg/960px-Universal_TV_logo.svg.png",
       "grupo": "Undefined",
       "calidad": "1080p",
-      "url": "http://138.121.15.230:9002/UNIVERSAL-CHANNEL/index.m3u8",
+      "url": "http://38.250.174.39:8199/play/a01f/index.m3u8",
       "opciones": []
     },
     {
@@ -709,7 +709,7 @@
       "logo": "https://i.imgur.com/bZnDDPH.png",
       "grupo": "General",
       "calidad": "1080p",
-      "url": "http://190.93.224.42/WILLAX/index.m3u8",
+      "url": "http://38.250.174.39:8199/play/a03q/index.m3u8",
       "opciones": []
     },
     {
@@ -719,6 +719,15 @@
       "grupo": "General",
       "calidad": "1080p",
       "url": "https://cdn-edge1.cef-technology.com/wow/wow_tv/playlist.m3u8",
+      "opciones": []
+    },
+    {
+      "nombre": "Metropolitana del Cuzco (768p)",
+      "id": "MetropolitanadelCuzco.pe@SD",
+      "logo": "https://i.imgur.com/0B04qgM.png",
+      "grupo": "Music",
+      "calidad": "768p",
+      "url": "https://video1.earthcam.com/myearthcam/075ff02f78c35af55564cf3af3b3f750.flv/playlist.m3u8",
       "opciones": []
     },
     {
@@ -1821,15 +1830,6 @@
       "grupo": "Entertainment",
       "calidad": null,
       "url": "https://s3.tvdatta.com:3700/live/jjrtvlive.m3u8",
-      "opciones": []
-    },
-    {
-      "nombre": "Metropolitana del Cuzco",
-      "id": "MetropolitanadelCuzco.pe@SD",
-      "logo": "https://i.imgur.com/0B04qgM.png",
-      "grupo": "Music",
-      "calidad": null,
-      "url": "https://video1.earthcam.com/myearthcam/075ff02f78c35af55564cf3af3b3f750.flv/playlist.m3u8",
       "opciones": []
     },
     {

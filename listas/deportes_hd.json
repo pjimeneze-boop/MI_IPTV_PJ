@@ -1,6 +1,6 @@
 {
   "nombre": "Deportes HD",
-  "total": 357,
+  "total": 360,
   "canales": [
     {
       "nombre": "TRT Spor (1440p) [Geo-blocked]",
@@ -636,6 +636,15 @@
       "opciones": []
     },
     {
+      "nombre": "DAZN 1 Spain (1080p)",
+      "id": "DAZN1.uk@Spain",
+      "logo": "https://i.imgur.com/2Z2EmZF.png",
+      "grupo": "Sports",
+      "calidad": "1080p",
+      "url": "http://edge02.cdn.omxx.net/live/es/es/unit/dazn_1_fhd/index.m3u8",
+      "opciones": []
+    },
+    {
       "nombre": "DAZN 3 Spain (1080p)",
       "id": "DAZN3.uk@Spain",
       "logo": "https://i.imgur.com/2rXsq2m.png",
@@ -740,7 +749,7 @@
       "logo": "https://i.imgur.com/cDkIDIA.png",
       "grupo": "Sports",
       "calidad": "1080p",
-      "url": "https://live.elheddaftv.com:8081/elheddaftv/index.m3u8",
+      "url": "http://edge02.cdn.omxx.net/live/ar/dz/xx/el_heddaf/index.m3u8",
       "opciones": []
     },
     {
@@ -1190,7 +1199,7 @@
       "logo": "https://i.imgur.com/2fziU2B.png",
       "grupo": "Sports",
       "calidad": "1080p",
-      "url": "http://190.93.224.42/LIGA-1-MAX/index.m3u8",
+      "url": "http://186.33.57.100:8000/play/a2lc/index.m3u8",
       "opciones": []
     },
     {
@@ -1313,7 +1322,7 @@
       "logo": "https://i.imgur.com/Zt3iE86.png",
       "grupo": "Sports",
       "calidad": "1080p",
-      "url": "http://195.178.110.110/movistar/index.m3u8",
+      "url": "http://186.33.57.100:8000/play/a2m7/index.m3u8",
       "opciones": []
     },
     {
@@ -1430,7 +1439,7 @@
       "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/ON%20Golf.png",
       "grupo": "Sports",
       "calidad": "1080p",
-      "url": "https://vmttv.dpdns.org/tv360/?id=vtvcab-23-golf-channel",
+      "url": "https://vmttv.dpdns.org/tv360?id=vtvcab-23-golf-channel",
       "opciones": []
     },
     {
@@ -1925,7 +1934,7 @@
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025.png/960px-Tigo_Sports_2025.png",
       "grupo": "Sports",
       "calidad": "1080p",
-      "url": "http://186.33.57.100:8000/play/a27r/index.m3u8",
+      "url": "http://186.33.57.100:8000/play/a1az/index.m3u8",
       "opciones": []
     },
     {
@@ -2788,6 +2797,15 @@
       "opciones": []
     },
     {
+      "nombre": "MGG TV (720p)",
+      "id": "MGGTV.fr@SD",
+      "logo": "https://i.imgur.com/TFXXcIB.png",
+      "grupo": "Sports",
+      "calidad": "720p",
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mgg_tv/live.livx/playlist.m3u8",
+      "opciones": []
+    },
+    {
       "nombre": "Milan TV (720p)",
       "id": "MilanTV.it@SD",
       "logo": "https://i.imgur.com/gAMQfUw.png",
@@ -3118,6 +3136,15 @@
       "grupo": "Sports",
       "calidad": "720p",
       "url": "http://edge02.cdn.omxx.net/live/se/se/unit/c_more_live_4/index.m3u8",
+      "opciones": []
+    },
+    {
+      "nombre": "TV4 Sportkanalen (720p)",
+      "id": "TV4Sportkanalen.se@SD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/TV4_Sportkanalen_Logo_2023.svg/960px-TV4_Sportkanalen_Logo_2023.svg.png",
+      "grupo": "Sports",
+      "calidad": "720p",
+      "url": "http://edge02.cdn.omxx.net/live/se/se/unit/tv4_sportkanalen/index.m3u8",
       "opciones": []
     },
     {
