@@ -1,6 +1,6 @@
 {
   "nombre": "Perú 4K",
-  "total": 211,
+  "total": 209,
   "canales": [
     {
       "nombre": "A&E Latin America (1080p)",
@@ -180,15 +180,6 @@
       "grupo": "News",
       "calidad": "1080p",
       "url": "http://38.250.174.39:8199/play/a03p/index.m3u8",
-      "opciones": []
-    },
-    {
-      "nombre": "Food Network Latin America (1080p)",
-      "id": "FoodNetworkLatinAmerica.us@Panregional",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png",
-      "grupo": "Cooking",
-      "calidad": "1080p",
-      "url": "http://168.196.127.137:6001/play/a09v/index.m3u8",
       "opciones": []
     },
     {
@@ -593,15 +584,6 @@
       "grupo": "Entertainment",
       "calidad": "1080p",
       "url": "http://38.250.174.39:8199/play/a03b/index.m3u8",
-      "opciones": []
-    },
-    {
-      "nombre": "TNT Series Latin America (1080p)",
-      "id": "TNTSeriesLatinAmerica.us@Panregional",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/TNT_Series_2025.svg/1920px-TNT_Series_2025.svg.png",
-      "grupo": "Series",
-      "calidad": "1080p",
-      "url": "http://168.196.127.137:6001/play/a095/index.m3u8",
       "opciones": []
     },
     {
