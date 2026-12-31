@@ -45,8 +45,6 @@
 #DESCRIPTION AS3 Sport TV (1080p)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//mgv-awapa.akamaized.net/hls/live/2104282/MGV_CHANNEL15/master.m3u8:Awapa Sports TV (1080p) [Not 24/7]
 #DESCRIPTION Awapa Sports TV (1080p) [Not 24/7]
-#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//cdn-5.nxplay.com.br/BAND_SPORTS/index.m3u8:Band Sports (1080p)
-#DESCRIPTION Band Sports (1080p)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//bein-xtra-bein.amagi.tv/playlist.m3u8:beIN SPORTS XTRA (1080p)
 #DESCRIPTION beIN SPORTS XTRA (1080p)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8:beIN SPORTS XTRA en Espanol (1080p)
@@ -163,8 +161,6 @@
 #DESCRIPTION Hard Knocks (1080p) [Not 24/7]
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web:HTSpor TV (1080p)
 #DESCRIPTION HTSpor TV (1080p)
-#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//dethich.pw/htvthethao/index.m3u8:HTV Sports (1080p)
-#DESCRIPTION HTV Sports (1080p)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//d3k8wzt41aflvx.cloudfront.net/INTERTV/Live.m3u8:Inter TV (Italy) (1080p)
 #DESCRIPTION Inter TV (Italy) (1080p)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//amg00861-amg00861c6-stirr-us-8229.playouts.now.amagi.tv/playlist.m3u8:InTrouble (1080p)
@@ -201,8 +197,6 @@
 #DESCRIPTION M Sports (1080p)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//srvx1.selftv.video/dmchannel/live/playlist.m3u8:MadeinBO TV (1080p)
 #DESCRIPTION MadeinBO TV (1080p)
-#SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//141.94.193.53/Match4_HD/index.m3u8:Match4 (1080p)
-#DESCRIPTION Match4 (1080p)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//streams2.sofast.tv/vglive-sk-462904/playlist.m3u8:MMA-TV.com (1080p)
 #DESCRIPTION MMA-TV.com (1080p)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//live.mnb.mn/hls/mnb_sport.stream.m3u8:MNB Sport (1080p)
@@ -389,6 +383,8 @@
 #DESCRIPTION Bahrain Sports 1 (720p) [Not 24/7]
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//5c7b683162943.streamlock.net/live/ngrp%3abahrainsportstwo_all/playlist.m3u8:Bahrain Sports 2 (720p) [Not 24/7]
 #DESCRIPTION Bahrain Sports 2 (720p) [Not 24/7]
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//170.83.16.50/BAND_SPORTS/index.m3u8:Band Sports (720p)
+#DESCRIPTION Band Sports (720p)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//cdn3.wowza.com/5/ZWQ1K2NYTmpFbGsr/BEK-WOWZA-1/smil%3aBEKPRIMEW.smil/playlist.m3u8:BEK Sports West (720p)
 #DESCRIPTION BEK Sports West (720p)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//live-evg10.tv360.bitel.com.pe/bitel/bicolorfree_abr/playlist.m3u8:Bicolor+ (720p)
@@ -543,8 +539,8 @@
 #DESCRIPTION Turf Movil (720p)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//cdn.tvmatic.net/fight.m3u8:TVMatic Fight (720p)
 #DESCRIPTION TVMatic Fight (720p)
-#SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//stream.smashmalta.com%3a25461/smash/public/29:TVMsport+ (720p) [Geo-blocked]
-#DESCRIPTION TVMsport+ (720p) [Geo-blocked]
+#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//dist7.tvmi.mt/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOjU3MjU4MzY2LCJhdWQiOiI3Ny43MS4xNzYuNzYiLCJleHAiOjE3OTg3MzA5Nzd9.cmO51SOsE-VqVUnNjJ0ZlwkcawzvIwi4GsjCcYJRJHY/live/4/0/index.m3u8:TVMsport+ (720p)
+#DESCRIPTION TVMsport+ (720p)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//rpn.bozztv.com/gusa/gusa-tvsbowling/index.m3u8:TVS Bowling Network (720p)
 #DESCRIPTION TVS Bowling Network (720p)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//rpn.bozztv.com/gusa/gusa-tvssports/index.m3u8:TVS Sports (720p) [Not 24/7]
@@ -555,10 +551,6 @@
 #DESCRIPTION TVS Women Sports (720p)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:http%3a//200.32.231.178/USA_NETWORK/index.m3u8:USA Network (720p)
 #DESCRIPTION USA Network (720p)
-#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//dethich.pw/thvl4/index.m3u8:Vinh Long TV 4 (720p)
-#DESCRIPTION Vinh Long TV 4 (720p)
-#SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//dethich.pw/vtv6/index.m3u8:VTV6 (720p)
-#DESCRIPTION VTV6 (720p)
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//wapa.hostless.app/WAPA-TV-4-2.m3u8:WAPA-TV 4.2 (720p) [Not 24/7]
 #DESCRIPTION WAPA-TV 4.2 (720p) [Not 24/7]
 #SERVICE 4097:0:1:0:0:0:0:0:0:0:https%3a//tvsen5.aynaott.com/willowhd/index.m3u8:Willow (720p)

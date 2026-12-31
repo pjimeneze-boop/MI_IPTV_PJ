@@ -1,6 +1,6 @@
 {
   "nombre": "Deportes HD",
-  "total": 284,
+  "total": 280,
   "canales": [
     {
       "nombre": "TRT Spor (1440p) [Geo-blocked]",
@@ -210,15 +210,6 @@
       "grupo": "Sports",
       "calidad": "1080p",
       "url": "https://mgv-awapa.akamaized.net/hls/live/2104282/MGV_CHANNEL15/master.m3u8",
-      "opciones": []
-    },
-    {
-      "nombre": "Band Sports (1080p)",
-      "id": "BandSports.br@SD",
-      "logo": "https://i.imgur.com/EuPvzJe.png",
-      "grupo": "Sports",
-      "calidad": "1080p",
-      "url": "https://cdn-5.nxplay.com.br/BAND_SPORTS/index.m3u8",
       "opciones": []
     },
     {
@@ -744,15 +735,6 @@
       "opciones": []
     },
     {
-      "nombre": "HTV Sports (1080p)",
-      "id": "HTVSports.vn@SD",
-      "logo": "https://upload.wikimedia.org/wikipedia/vi/3/3f/HTV_THETHAO_2014.png",
-      "grupo": "Sports",
-      "calidad": "1080p",
-      "url": "https://dethich.pw/htvthethao/index.m3u8",
-      "opciones": []
-    },
-    {
       "nombre": "Inter TV (Italy) (1080p)",
       "id": "InterTV.it@SD",
       "logo": "https://i.imgur.com/FUTqh2L.png",
@@ -918,15 +900,6 @@
       "grupo": "Sports",
       "calidad": "1080p",
       "url": "https://srvx1.selftv.video/dmchannel/live/playlist.m3u8",
-      "opciones": []
-    },
-    {
-      "nombre": "Match4 (1080p)",
-      "id": "Match4.hu@SD",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/5/55/Match4_2026.svg/revision/latest?cb=20260903131006",
-      "grupo": "Sports",
-      "calidad": "1080p",
-      "url": "http://141.94.193.53/Match4_HD/index.m3u8",
       "opciones": []
     },
     {
@@ -1767,6 +1740,15 @@
       "opciones": []
     },
     {
+      "nombre": "Band Sports (720p)",
+      "id": "BandSports.br@SD",
+      "logo": "https://i.imgur.com/EuPvzJe.png",
+      "grupo": "Sports",
+      "calidad": "720p",
+      "url": "http://170.83.16.50/BAND_SPORTS/index.m3u8",
+      "opciones": []
+    },
+    {
       "nombre": "BEK Sports West (720p)",
       "id": "BEKSports.us@West",
       "logo": "https://i.imgur.com/1l3t5jd.png",
@@ -2473,12 +2455,12 @@
       "opciones": []
     },
     {
-      "nombre": "TVMsport+ (720p) [Geo-blocked]",
+      "nombre": "TVMsport+ (720p)",
       "id": "TVMsportPlus.mt@SD",
       "logo": "https://i.imgur.com/YIreFti.png",
       "grupo": "Sports",
       "calidad": "720p",
-      "url": "http://stream.smashmalta.com:25461/smash/public/29",
+      "url": "https://dist7.tvmi.mt/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOjU3MjU4MzY2LCJhdWQiOiI3Ny43MS4xNzYuNzYiLCJleHAiOjE3OTg3MzA5Nzd9.cmO51SOsE-VqVUnNjJ0ZlwkcawzvIwi4GsjCcYJRJHY/live/4/0/index.m3u8",
       "opciones": []
     },
     {
@@ -2524,24 +2506,6 @@
       "grupo": "Comedy;Movies;Series;Sports",
       "calidad": "720p",
       "url": "http://200.32.231.178/USA_NETWORK/index.m3u8",
-      "opciones": []
-    },
-    {
-      "nombre": "Vinh Long TV 4 (720p)",
-      "id": "VinhLongTV4.vn@SD",
-      "logo": "https://i.imgur.com/ARhIkvR.png",
-      "grupo": "Culture;Entertainment;Sports;Travel",
-      "calidad": "720p",
-      "url": "https://dethich.pw/thvl4/index.m3u8",
-      "opciones": []
-    },
-    {
-      "nombre": "VTV6 (720p)",
-      "id": "VTV6.vn@HD",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/4/4e/VTV6_new_logo_2026.webp",
-      "grupo": "Sports",
-      "calidad": "720p",
-      "url": "https://dethich.pw/vtv6/index.m3u8",
       "opciones": []
     },
     {
